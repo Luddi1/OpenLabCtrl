@@ -34,15 +34,15 @@ Open source library for FPGA-timed laboratory/experiment control on Red Pitaya S
 Please install the Zynq TCP Control library (TCP-based control utilities for ZYNQ FPGA boards, enabling remote bitstream loading and memory IO). 
 * Clone the repository
     ``` 
-    git clone https://github.com/dspsandbox/zynq_utils/tree/master/zynq_tcp_ctrl
+    git clone https://github.com/RedPitaya/Zynq-TCP-Control
     ```
   
-* Follow the remote & local [installation instructions](https://github.com/dspsandbox/zynq_utils/blob/master/zynq_tcp_ctrl/README.md)
+* Follow the remote & local [installation instructions](https://github.com/RedPitaya/Zynq-TCP-Control/README.md)
 
 ### This Library
 * Clone the Zynq TCP Control repository:
   ```
-  git clone https://github.com/dspsandbox/OpenLabCtrl/tree/main
+  git clone https://github.com/RedPitaya/OpenLabCtrl
   ```
 
 * Navigate to the python lib and install via pip3 (-e for editable install):
@@ -54,7 +54,7 @@ Please install the Zynq TCP Control library (TCP-based control utilities for ZYN
 
 ## Documentation
 * [High level introduction](https://content.redpitaya.com/blog/democratizing-quantum-experiment-control-with-openlabctrl) (Red Pitaya blog).
-* [Pyhton API Reference](https://dspsandbox.github.io/OpenLabCtrl/) (latest version).
+* [Pyhton API Reference](https://RedPitaya.github.io/OpenLabCtrl/) (latest version).
 
 ## Examples
 |Notebook | Description|
