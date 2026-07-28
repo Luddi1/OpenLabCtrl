@@ -37,7 +37,7 @@ Please install the Zynq TCP Control library (TCP-based control utilities for ZYN
     git clone https://github.com/RedPitaya/Zynq-TCP-Control
     ```
   
-* Follow the remote & local [installation instructions](https://github.com/RedPitaya/Zynq-TCP-Control/README.md)
+* Follow the remote & local [installation instructions](https://github.com/RedPitaya/Zynq-TCP-Control#installation)
 
 ### This Library
 * Clone the Zynq TCP Control repository:
@@ -66,6 +66,8 @@ Please install the Zynq TCP Control library (TCP-based control utilities for ZYN
 [04_rf_in_out.ipynb](example/04_rf_in_out.ipynb) | RF synthesis and acquisition via high-speed analog IOs
 [05_param_io_frame.ipynb](example/05_param_io_frame.ipynb) | Parameterizable IO frames and configurable sequences 
 [06_multi_device_sync.ipynb](example/06_multi_device_sync.ipynb) | Multi-device synchronization and scalability 
+[07_spin_echo.ipynb](example/07_spin_echo.ipynb) | Spin echo pulse sequence with external microwave source and IQ modulation.
+
 
 
 ## IOs & Pin Mapping
