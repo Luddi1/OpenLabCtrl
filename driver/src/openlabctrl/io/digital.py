@@ -15,6 +15,7 @@ class DigitalIo(BaseIo):
 
     .. note::
         Ports configured as inputs (high-impedance via :meth:`tristate`) include internal pull-up resistors and will idle high when left undriven.
+   
     """
     def __init__(self, addr, clk_freq):
         super().__init__(addr, clk_freq)
@@ -31,9 +32,12 @@ class DigitalIo(BaseIo):
 
     def tristate(self, val: int, mask: int = 0b1111):
         """
-        Set direction (output/tristate) of masked ports.
+        Set direction (output/tristate) of masked ports. 
         A ``0`` bit configures the corresponding port as a driven output; a ``1`` bit puts it in high-impedance (input) mode.
         E.g. ``val=0b0010`` and ``mask=0b1010`` will result in port[0] -> unchanged, port[1] -> high-Z (input), port[2] -> unchanged and port[3] -> driven (output).
+
+        .. note::
+            Tristate (high-impedance / input) is the default configuration of all digital ports.
 
         :param val: Direction value (0 = driven output, 1 = high-impedance / input).
         :param mask: Bit mask for updating digital ports.
