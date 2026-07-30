@@ -11,3 +11,4 @@ Examples
    examples/04_rf_in_out
    examples/05_param_io_frame
    examples/06_multi_device_sync
+   examples/07_spin_echo
