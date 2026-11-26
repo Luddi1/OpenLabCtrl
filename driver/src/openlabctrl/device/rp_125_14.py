@@ -43,9 +43,9 @@ class Rp_125_14(Rp_base):
     }
     MMAP_DICT = {
         "pl" : {"addr": 0x4000_0000, "size": 0x0010_0000},
-        "mem_instr" : {"addr": 0x0100_0000, "size": 0x0100_0000},
-        "mem_scope_0" : {"addr": 0x0200_0000, "size": 0x0080_0000},
-        "mem_scope_1" : {"addr": 0x0280_0000, "size": 0x0080_0000}
+        "mem_instr" : {"addr": 0x0200_0000, "size": 0x0080_0000},
+        "mem_scope_0" : {"addr": 0x0280_0000, "size": 0x0040_0000},
+        "mem_scope_1" : {"addr": 0x02C0_0000, "size": 0x0040_0000}
     }
     ADDR_DICT = {
         "reg_bank_err" : 0x4000_0000, 
